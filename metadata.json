@@ -1,0 +1,8 @@
+{
+  "name": "Aternos 24/7 Keep-Alive Bot",
+  "description": "Cross-edition Minecraft keep-alive bot and Replit control console supporting Java and Bedrock Edition 1.21+ servers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
